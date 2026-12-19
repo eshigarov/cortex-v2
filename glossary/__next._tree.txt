@@ -3,7 +3,7 @@
 :HL["/cortex-v2/_next/static/media/bb3ef058b751a6ad-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/cortex-v2/_next/static/media/cd87a8f174d93ac6-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/cortex-v2/_next/static/css/371d70ffcce624a0.css","style"]
-:HL["/cortex-v2/_next/static/css/9626bd9d2bfbf66c.css","style"]
+:HL["/cortex-v2/_next/static/css/51f729940cf16371.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"glossary","h":96,"c":"$Q2"}]]
-0:{"b":"E0YbzxEMwu-6EZvzTfTWN","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"uESjZzwKZP37dB8YgprQH","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
