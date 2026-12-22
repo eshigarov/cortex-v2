@@ -1,0 +1,14 @@
+{
+  "name": "Cortex · Данарт",
+  "short_name": "Cortex",
+  "description": "Демо рабочего места собственника: агенты, онтология, деньги и логистика",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0e12",
+  "theme_color": "#0b0e12",
+  "lang": "ru",
+  "icons": [
+    { "src": "./danart/logo.webp", "sizes": "192x192", "type": "image/webp" }
+  ]
+}
