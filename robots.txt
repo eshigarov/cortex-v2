@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://eshigarov.github.io/cortex-v2/sitemap.xml
