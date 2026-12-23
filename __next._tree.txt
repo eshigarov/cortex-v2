@@ -5,4 +5,4 @@
 :HL["/cortex-v2/_next/static/css/371d70ffcce624a0.css","style"]
 :HL["/cortex-v2/_next/static/css/434cc6c6b668d875.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"MLcLgaqGSd71oDy466cq8","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"vVIbz9naF3DuMtUJPiB8Q","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
