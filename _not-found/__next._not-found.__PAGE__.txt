@@ -1,30 +1,45 @@
 1:"$Sreact.fragment"
-2:"static/chunks/500-fc3b64d9ff4a32a7.js"
-3:"static/chunks/app/layout-a3471dd87242c0bb.js"
-4:I[5995,["500","$2","177","$3"],"SiteChrome"]
-5:I[7121,[],""]
-6:I[4581,[],""]
-d:I[484,[],"OutletBoundary"]
-e:"$Sreact.suspense"
+3:"static/chunks/500-fc3b64d9ff4a32a7.js"
+4:"static/chunks/app/layout-f46767d5a6a082ef.js"
+5:I[5995,["500","$3","177","$4"],"SiteChrome"]
+6:I[7121,[],""]
+7:I[4581,[],""]
+e:I[484,[],"OutletBoundary"]
 11:"ViewportBoundary"
 12:I[484,[],"$11"]
 13:"MetadataBoundary"
 14:I[484,[],"$13"]
-15:I[6869,[],"IconMark"]
-:HL["/cortex-v2/_next/static/css/371d70ffcce624a0.css","style"]
-:HL["/cortex-v2/_next/static/css/2e468b688961d130.css","style"]
-8:X
-b:X
-b:C
-c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],null,["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$8"}}]]
-9:[["children",{"s":"_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/cortex-v2/_next/static/css/371d70ffcce624a0.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/cortex-v2/_next/static/css/2e468b688961d130.css","precedence":"next"}]],["$","html",null,{"lang":"ru","className":"__variable_a9afc7 __variable_d3024d","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem('cortex.site.theme');if(t==='dark'||t==='light'){document.documentElement.setAttribute('data-theme',t)}}catch(e){}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://eshigarov.github.io/cortex-v2/#org\",\"name\":\"Cortex\",\"url\":\"https://eshigarov.github.io/cortex-v2/\",\"email\":\"hello@cortex-core.ru\",\"description\":\"Cortex — слой контекста и мозг компании для ИИ-агентов: онтология, граф знаний, память и журнал решений.\"},{\"@type\":\"WebSite\",\"@id\":\"https://eshigarov.github.io/cortex-v2/#site\",\"name\":\"Cortex\",\"url\":\"https://eshigarov.github.io/cortex-v2/\",\"inLanguage\":\"ru-RU\",\"publisher\":{\"@id\":\"https://eshigarov.github.io/cortex-v2/#org\"}}]}"}}]]}],["$","body",null,{"className":"antialiased","children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]}]}]]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Cortex, инфраструктура проверяемых решений для ИИ-агентов"}],["$","meta","1",{"name":"description","content":"Cortex — слой контекста и мозг компании для ИИ-агентов: онтология, память, граф знаний, журнал решений. Проверяемые решения вместо уверенных ответов."}],["$","link","2",{"rel":"canonical","href":"https://eshigarov.github.io/cortex-v2/"}],["$","meta","3",{"property":"og:title","content":"Cortex — мозг компании: автоматизированные решения, которые можно проверить"}],["$","meta","4",{"property":"og:description","content":"Cortex не заменяет учётные системы. Он соединяет знания компании, её память и действия — чтобы агент отвечал по вашим данным, действовал и объяснял каждый вывод."}],["$","meta","5",{"property":"og:url","content":"https://eshigarov.github.io/cortex-v2/"}],["$","meta","6",{"property":"og:site_name","content":"Cortex"}],["$","meta","7",{"property":"og:locale","content":"ru_RU"}],["$","meta","8",{"property":"og:image","content":"https://eshigarov.github.io/cortex-v2/og.png"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:image:alt","content":"Cortex — мозг компании"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Cortex — мозг компании: автоматизированные решения, которые можно проверить"}],["$","meta","15",{"name":"twitter:description","content":"Cortex не заменяет учётные системы. Он соединяет знания компании, её память и действия — чтобы агент отвечал по вашим данным, действовал и объяснял каждый вывод."}],["$","meta","16",{"name":"twitter:image","content":"https://eshigarov.github.io/cortex-v2/og.png"}],["$","link","17",{"rel":"icon","href":"/cortex-v2/favicon.ico?45c3e4ba3f260791","type":"image/x-icon","sizes":"16x16"}],["$","link","18",{"rel":"icon","href":"/cortex-v2/icon.svg?6b9cee9661d84bc7","type":"image/svg+xml","sizes":"any"}],["$","$L15","19",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":null,"s":"$8"}},"a":"$@17","u":"$@18","b":"jm0hXFNrVBbyY5NgonePH"}
-f:null
-8:300
-18:true
-8:C
-17:0
-a:"$undefined"
-7:"$undefined"
-16:"$undefined"
+15:"$Sreact.suspense"
+:HL["/_next/static/css/0f42a5be43f254c0.css","style"]
+:HL["/_next/static/css/2e468b688961d130.css","style"]
+2:["$","div",null,{"children":["$","img",null,{"src":"https://mc.yandex.ru/watch/115457182","style":{"position":"absolute","left":"-9999px"},"alt":""}]}]
+9:X
+c:X
+c:C
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],null,["$","$Le",null,{"children":"$Lf"}]]}],"p":"$@10","v":null,"s":"$9"}}]]
+a:[["children",{"s":"_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0f42a5be43f254c0.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/2e468b688961d130.css","precedence":"next"}]],["$","html",null,{"lang":"ru","className":"__variable_ee0627 __variable_d39526","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem('cortex.site.theme');if(t==='dark'||t==='light'){document.documentElement.setAttribute('data-theme',t)}}catch(e){}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://cortex-core.ru/#org\",\"name\":\"Cortex\",\"url\":\"https://cortex-core.ru/\",\"email\":\"hello@cortex-core.ru\",\"description\":\"Cortex — слой контекста и мозг компании для ИИ-агентов: онтология, граф знаний, память и журнал решений.\"},{\"@type\":\"WebSite\",\"@id\":\"https://cortex-core.ru/#site\",\"name\":\"Cortex\",\"url\":\"https://cortex-core.ru/\",\"inLanguage\":\"ru-RU\",\"publisher\":{\"@id\":\"https://cortex-core.ru/#org\"}}]}"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(m,e,t,r,i,k,a){\n    m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};\n    m[i].l=1*new Date();\n    for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}\n    k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)\n})(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=115457182', 'ym');\nym(115457182, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:\"dataLayer\", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"document.addEventListener('click', function (e) {\n  try {\n    var el = e.target && e.target.closest ? e.target.closest('a') : null;\n    if (!el) return;\n    var href = el.getAttribute('href') || '';\n    if (typeof window.ym !== 'function') return;\n    if (href.indexOf('mailto:') === 0) window.ym(115457182, 'reachGoal', 'mailto_click');\n    else if (href.indexOf('#contact') !== -1) window.ym(115457182, 'reachGoal', 'contact_click');\n  } catch (err) {}\n}, true);"}}]]}],["$","body",null,{"className":"antialiased","children":[["$","noscript",null,{"children":"$2"}],["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]}]]}]]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Cortex, инфраструктура проверяемых решений для ИИ-агентов"}],["$","meta","1",{"name":"description","content":"Cortex — слой контекста и мозг компании для ИИ-агентов: онтология, память, граф знаний, журнал решений. Проверяемые решения вместо уверенных ответов."}],["$","link","2",{"rel":"canonical","href":"https://cortex-core.ru/"}],["$","meta","3",{"property":"og:title","content":"Cortex — мозг компании: автоматизированные решения, которые можно проверить"}],["$","meta","4",{"property":"og:description","content":"Cortex не заменяет учётные системы. Он соединяет знания компании, её память и действия — чтобы агент отвечал по вашим данным, действовал и объяснял каждый вывод."}],["$","meta","5",{"property":"og:url","content":"https://cortex-core.ru/"}],["$","meta","6",{"property":"og:site_name","content":"Cortex"}],["$","meta","7",{"property":"og:locale","content":"ru_RU"}],"$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21"]}]}],null]}],"$L22"]}],"p":"$@23","v":null,"s":"$9"}},"a":"$@24","u":"$@25","b":"BKcoVZpMuj6PJPA66QlXn"}
+27:I[6869,[],"IconMark"]
+f:["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@26"}]
+16:["$","meta","8",{"property":"og:image","content":"https://cortex-core.ru/og.png"}]
+17:["$","meta","9",{"property":"og:image:width","content":"1200"}]
+18:["$","meta","10",{"property":"og:image:height","content":"630"}]
+19:["$","meta","11",{"property":"og:image:alt","content":"Cortex — мозг компании"}]
+1a:["$","meta","12",{"property":"og:type","content":"website"}]
+1b:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+1c:["$","meta","14",{"name":"twitter:title","content":"Cortex — мозг компании: автоматизированные решения, которые можно проверить"}]
+1d:["$","meta","15",{"name":"twitter:description","content":"Cortex не заменяет учётные системы. Он соединяет знания компании, её память и действия — чтобы агент отвечал по вашим данным, действовал и объяснял каждый вывод."}]
+1e:["$","meta","16",{"name":"twitter:image","content":"https://cortex-core.ru/og.png"}]
+1f:["$","link","17",{"rel":"icon","href":"/favicon.ico?45c3e4ba3f260791","type":"image/x-icon","sizes":"16x16"}]
+20:["$","link","18",{"rel":"icon","href":"/icon.svg?6b9cee9661d84bc7","type":"image/svg+xml","sizes":"any"}]
+21:["$","$L27","19",{}]
+22:["$","meta",null,{"name":"next-size-adjust","content":""}]
+9:300
+26:null
+25:true
+9:C
+24:0
+b:"$undefined"
+8:"$undefined"
+23:"$undefined"
 10:"$undefined"
