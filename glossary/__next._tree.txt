@@ -6,4 +6,4 @@
 :HL["/cortex-v2/_next/static/css/434cc6c6b668d875.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"glossary","h":96,"c":"$Q2"}]]
-0:{"b":"XxxjaLmuqA8_U9jn2Y_jW","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"IXIr_0n5iwmrUar-V1-lR","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
