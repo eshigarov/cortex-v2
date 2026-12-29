@@ -1,0 +1,12 @@
+:HL["/_next/static/media/0aa834ed78bf6d07-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/6961d055d00ff7ec-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/bb3ef058b751a6ad-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/cd87a8f174d93ac6-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/0f42a5be43f254c0.css","style"]
+:HL["/_next/static/css/ffaa9582e9979185.css","style"]
+:HL["/demo-shots/legal-agent.jpg","image"]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"screen","t":"d","k":"agent","s":[]},"h":96,"c":"$Q4"}]]
+2:[["children",{"s":{"n":"demo","t":"d","k":"legal","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"demos","h":64,"c":"$Q2"}]]
+0:{"b":"MaHkiofRxm8bAVlk8QhV3","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
