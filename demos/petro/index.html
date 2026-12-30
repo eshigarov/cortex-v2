@@ -22,9 +22,49 @@
     <!-- /Yandex.Metrika counter -->
     <script type="module" crossorigin src="/demos/petro/assets/index-DM1gILEF.js"></script>
     <link rel="stylesheet" crossorigin href="/demos/petro/assets/index-BadOPWVP.css">
-  </head>
+  <style id="cortex-return-style">
+  body{padding-top:30px !important}
+  #cortex-return{position:fixed;top:0;left:0;right:0;height:30px;z-index:9999;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 12px;box-sizing:border-box;background:#0b0e12;color:#e6e8ec;font:500 12px/1 ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;border-bottom:1px solid rgba(255,255,255,.12)}
+  #cortex-return a{color:#e6e8ec;text-decoration:none}
+  #cortex-return a:hover{text-decoration:underline}
+  .topbar{top:30px !important}
+  .side{top:30px !important;height:calc(100vh - 30px) !important}
+  .dealer-side{top:30px !important}
+</style>
+</head>
   <body>
+<div id="cortex-return"><a href="https://cortex-core.ru/" id="cortex-return-home">← Вернуться на сайт Cortex</a><a href="/demos/petro/flows/" id="cortex-return-desc">Описание экрана →</a></div>
     <noscript><div><img src="https://mc.yandex.ru/watch/115457182" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
     <div id="root"></div>
-  </body>
+  <script>
+(function(){
+  var SITE = 'https://cortex-core.ru/';
+  var KEY = 'tab';
+  var MAP = {"flows": "flows", "history": "history", "assets": "assets", "ai": "ai"};
+  var FALLBACK = 'flows';
+  function slug(){
+    var k = '';
+    if (KEY === 'hash') k = (location.hash || '').replace(/^#\/?/, '').split(/[?&]/)[0].replace(/\/$/, '');
+    else { try { k = new URLSearchParams(location.search).get(KEY) || ''; } catch (e) { k = ''; } }
+    return MAP[k] || FALLBACK;
+  }
+  document.addEventListener('click', function(e){
+    var t = e.target;
+    if (!t || !t.closest) return;
+    if (t.closest('button') || t.closest('a')) return;
+    var logo = t.closest('.side-head') || t.closest('.dealer-side > div:first-child');
+    if (!logo) return;
+    e.preventDefault();
+    location.href = SITE;
+  }, false);
+  var d = document.getElementById('cortex-return-desc');
+  if (d) {
+    d.addEventListener('click', function(ev){
+      ev.preventDefault();
+      location.href = '/demos/petro/' + slug() + '/';
+    });
+  }
+})();
+</script>
+</body>
 </html>
